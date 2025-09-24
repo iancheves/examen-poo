@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmmodificaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmmodificaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|c:\\users\\ian\\desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|c:\\users\\ian\\desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\servicios\\servicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\servicios\\servicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|c:\\users\\ian\\desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmasignarbeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmasignarbeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmasignarbeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmasignarbeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|c:\\users\\ian\\desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmagregaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmagregaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\forms\\frmagregaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B24C09E-8EB0-4097-B187-BAD0409E8D71}|pooexamen-final\\pooexamen-final.csproj|solutionrelative:pooexamen-final\\forms\\frmagregaralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 922,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmMain.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmMain.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmMain.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:07:31.051Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmMain.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmMain.cs*",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmMain.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwDAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:08:19.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Servicios.cs",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Servicios\\Servicios.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Servicios\\Servicios.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Servicios\\Servicios.cs",
+              "RelativeToolTip": "pooexamen-final\\Servicios\\Servicios.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwDgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:34:06.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAsignarBeca.cs",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADgvykAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:09:27.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmAsignarBeca.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmAsignarBeca.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAsignarBeca.cs [Dise\u00F1o]",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmAsignarBeca.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:08:23.978Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmModificarAlumno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmModificarAlumno.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmModificarAlumno.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmModificarAlumno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmModificarAlumno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:12:47.103Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmAgregarAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:46:35.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAgregarAlumno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "RelativeDocumentMoniker": "pooexamen-final\\Forms\\frmAgregarAlumno.cs",
+              "ToolTip": "C:\\Users\\Ian\\Desktop\\cssharp2025finales\\pooexamen-final\\pooexamen-final\\Forms\\frmAgregarAlumno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "pooexamen-final\\Forms\\frmAgregarAlumno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:12:05.247Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
